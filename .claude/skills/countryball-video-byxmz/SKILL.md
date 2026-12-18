@@ -1,9 +1,9 @@
 ---
-name: countryball-video
+name: countryball-video-byxmz
 description: Build vertical (1080x1920, ~23 s) "What If X Ate 5 Neighbours" countryball map Shorts/Reels for the What If ByXMZ channel (YouTube + @seetuuweek1 Instagram) — satellite map, countryball eats neighbours, dopamine mechanics, TTS, IG dance mix, cover, vidIQ upload. Use when asked to prepare daily videos ("N декабрь учун иккита видео тайёрла").
 ---
 
-# countryball-video
+# countryball-video-byxmz
 
 Pipeline that produced the Dec 15–21 videos. Everything is code; no Blender needed.
 
